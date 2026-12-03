@@ -165,3 +165,14 @@ footer{background:#fff;padding:33px 0 45px}
 /* BDS3-inspired typography: Open Sans for body text and Oswald for main headings */
 body,button,select,input{font-family:'Open Sans',Arial,sans-serif}
 h1,h2,.hero h1,.section-head h2{font-family:'Oswald','Arial Narrow',sans-serif;font-weight:400;letter-spacing:.025em;text-transform:uppercase}
+
+/* Review refinements: keep desktop navigation together and surface clear homepage routes */
+@media(min-width:1101px){.header-inner{gap:14px}.brand{min-width:205px}.main-nav{gap:13px;flex-wrap:nowrap;white-space:nowrap}.main-nav a{font-size:12px}}
+@media(max-width:1100px){.main-nav{gap:20px}}
+.hero-actions{display:flex;justify-content:center;align-items:center;gap:13px;flex-wrap:wrap;margin-top:31px}
+.hero-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid rgba(255,255,255,.55);border-radius:4px;text-decoration:none;font-size:14px;font-weight:650;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.hero-action.primary{background:#e4b44b;border-color:#e4b44b;color:#18394e}
+.hero-action.primary:hover,.hero-action.primary:focus{background:#f0ca70;border-color:#f0ca70;text-decoration:none}
+.hero-action.secondary{background:transparent;color:#fff}
+.hero-action.secondary:hover,.hero-action.secondary:focus{background:rgba(255,255,255,.12);border-color:#fff;text-decoration:none}
+@media(max-width:550px){.hero-actions{gap:10px;margin-top:24px}.hero-action{font-size:13px;padding:9px 14px}}
