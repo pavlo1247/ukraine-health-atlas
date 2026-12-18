@@ -2,11 +2,6 @@
 
 Static bilingual GitHub Pages site based on the visual style in the supplied example. The site has separate pages for Overview, Overall DALYs, Causes, Mortality, Life expectancy, Demography, Compare, Methods, Our partners and Contact. The Compare page includes all-cause DALY rates for Ukraine, neighboring countries and Global from the supplied IHME GBD 2023 extract. Forecasts are not included.
 
-## Upload the site
-
-1. Extract this ZIP file.
-2. Upload all extracted files and the `assets` folder to the root of your `ukraine-health-atlas` repository. Replace the existing files when asked.
-3. Commit the upload. GitHub Pages will publish the changes.
 
 ## Edit the templates
 
