@@ -1,4 +1,4 @@
 # Ukraine Health Atlas
 
-Static bilingual GitHub Pages site based on the visual style in the supplied example. The site has separate pages for Overview, Overall DALYs, Causes, Mortality, Life expectancy, Demography, Compare, Methods, Our partners and Contact. The Compare page includes all-cause DALY rates for Ukraine, neighboring countries and Global from the supplied IHME GBD 2023 extract. Forecasts are not included.
-
+Ukraine Health Atlas is an open-access, bilingual (English and Ukrainian) platform for exploring population health, disease burden, mortality, and demographic trends in Ukraine.
+Based on data from the Global Burden of Disease Study 2023 (GBD 2023), developed by the Institute for Health Metrics and Evaluation (IHME), the platform provides interactive visualizations of health indicators, their temporal changes, and comparisons between Ukraine, neighboring countries, and global estimates.
